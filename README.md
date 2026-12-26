@@ -52,14 +52,3 @@ soon
   <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB&hide_border=true" height="150" />
 </p>
 
-## 📌 
-- 🔥 
-- 🤖  
-- 📈 **Analytics Dashboard** –
-
-## 🤝 
-- Telegram: @yourhandle  
-- Discord: yourname#1234  
-- Email: you@example.com
-
----
